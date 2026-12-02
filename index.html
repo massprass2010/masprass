@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Portofolio Moh Eka Prastiya, siswa kelas XRPL 4 SMK Krian 1."
+    data-i18n="metaDescription"
+  >
+
+  <title data-i18n="pageTitle">Portofolio — Moh Eka Prastiya</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- NAVBAR -->
+  <header class="site-header" id="beranda">
+    <nav class="navbar">
+
+      <a href="#beranda" class="brand">
+        mep<span>.</span>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#tentang" class="nav-item" data-i18n="navAbout">
+          Tentang Saya
+        </a>
+
+        <a href="#keahlian" class="nav-item" data-i18n="navSkills">
+          Keahlian
+        </a>
+
+        <a href="#proyek" class="nav-item" data-i18n="navProjects">
+          Proyek
+        </a>
+
+        <a href="#prestasi" class="nav-item" data-i18n="navAchievements">
+          Prestasi
+        </a>
+
+        <a href="#kontak" class="nav-item" data-i18n="navContact">
+          Kontak
+        </a>
+      </div>
+
+      <div class="nav-controls">
+
+        <button
+          class="language-toggle"
+          id="language-toggle"
+          type="button"
+          aria-label="Ganti bahasa"
+        >
+          EN
+        </button>
+
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-label="Ganti tema"
+        >
+          ☾
+        </button>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Buka menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero section-wrap">
+
+      <div class="hero-art reveal">
+
+        <div class="art-circle circle-one"></div>
+        <div class="art-circle circle-two"></div>
+
+        <div class="avatar">
+          <img
+            src="https://cdn.phototourl.com/member/2026-09-30-96e65aa9-0f7b-40e2-ac6b-a4b14aefa753.jpg"
+            alt="Foto profil Moh Eka Prastiya"
+            data-i18n-alt="profileAlt"
+          >
+        </div>
+
+        <button class="mascot" id="mascot" type="button" aria-label="Ajak maskot bermain" data-i18n-aria="mascotLabel">
+          <span class="mascot-orbit" aria-hidden="true"><span>✦</span><span>✧</span><span>♥</span></span>
+          <span class="mascot-crown" aria-hidden="true">✦</span>
+          <span class="mascot-arm mascot-arm-left"></span>
+          <span class="mascot-arm mascot-arm-right"></span>
+          <span class="mascot-eye mascot-eye-left"></span>
+          <span class="mascot-eye mascot-eye-right"></span>
+          <span class="mascot-cheek mascot-cheek-left"></span>
+          <span class="mascot-cheek mascot-cheek-right"></span>
+          <span class="mascot-mouth"></span>
+          <span class="mascot-spark">✦</span>
+          <span class="mascot-bond" aria-hidden="true">
+            <span class="mascot-level" id="mascot-level">Lv. 1</span>
+            <span class="mascot-bond-track"><span class="mascot-bond-fill" id="mascot-bond-fill"></span></span>
+          </span>
+          <span class="mascot-bubble" id="mascot-bubble" aria-live="polite" data-i18n="mascotHint">Klik aku! ✨</span>
+          <span class="mascot-heart" aria-hidden="true">♥</span>
+        </button>
+
+        <div class="floating-note note-top">
+          <span>🎓</span>
+          <span>XRPL 4 · No. 10</span>
+        </div>
+
+        <div class="floating-note note-bottom">
+          <span>🏫</span>
+          <span data-i18n="schoolName">SMK Krian 1</span>
+        </div>
+
+        <span class="art-sparkle sparkle-one">✳</span>
+        <span class="art-sparkle sparkle-two">✦</span>
+
+      </div>
+
+      <div class="hero-copy reveal">
+
+        <p class="eyebrow">
+          <span class="status-dot"></span>
+          <span data-i18n="heroEyebrow">
+            SISWA PPLG · KELAS XRPL 4
+          </span>
+        </p>
+
+        <h1>
+          <span data-i18n="heroGreeting">Halo, saya</span>
+          <span>Moh Eka Prastiya.</span>
+        </h1>
+
+        <p class="hero-role">
+          <span data-i18n="rolePrefix">Fokus belajar:</span>
+
+          <strong id="typewriter-text">
+            Pengembangan Web
+          </strong>
+
+          <span class="cursor">|</span>
+        </p>
+
+        <p class="hero-description" data-i18n="heroDescription">
+          Selamat datang di portofolio pribadi saya. Di sini, saya berbagi
+          sedikit tentang diri saya, hal-hal yang saya sukai, dan karya yang
+          saya buat selama belajar.
+        </p>
+
+        <div class="hero-actions">
+
+          <a href="#proyek" class="button button-primary">
+            <span data-i18n="viewWork">Lihat karya saya</span>
+            <span>↗</span>
+          </a>
+
+          <a href="#kontak" class="text-link">
+            <span data-i18n="contactMe">Hubungi saya</span>
+            <span>→</span>
+          </a>
+
+                </div>
+
+        <section class="zodiac-widget" aria-label="Pilih salah satu dari 12 rasi bintang">
+          <div class="zodiac-picker" id="zodiac-picker">
+            <p class="zodiac-kicker">PETA LANGIT</p>
+            <h2>12 Rasi Bintang</h2>
+            <p class="zodiac-instruction">Pilih rasi untuk melihat peta bintangnya</p>
+            <div class="zodiac-grid" id="zodiac-grid" role="group" aria-label="Daftar 12 rasi bintang"></div>
+          </div>
+          <div class="zodiac-preview" id="zodiac-preview" hidden aria-live="polite"></div>
+        </section>
+
+      </div>
+
+    </section>
+
+
+    <!-- TENTANG -->
+    <section
+      class="about section-wrap reveal"
+      id="tentang"
+    >
+
+      <div class="section-heading">
+
+        <p class="eyebrow" data-i18n="aboutEyebrow">
+          SEKILAS TENTANG SAYA
+        </p>
+
+        <h2 data-i18n="aboutTitle">
+          Tentang Saya
+        </h2>
+
+        <div class="about-highlights">
+
+          <div class="highlight-card">
+            <strong>XRPL 4</strong>
+            <span data-i18n="highlightClass">
+              Jurusan PPLG
+            </span>
+          </div>
+
+          <div class="highlight-card">
+            <strong>No. 10</strong>
+            <span data-i18n="highlightAbsen">
+              Nomor Absen
+            </span>
+          </div>
+
+          <div class="highlight-card">
+            <strong>Wonoayu</strong>
+            <span data-i18n="highlightHome">
+              Desa Becirongengor
+            </span>
+          </div>
+
+          <div class="highlight-card">
+            <strong>Voli</strong>
+            <span data-i18n="highlightHobby">
+              Hobi Olahraga
+            </span>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="about-copy">
+
+        <p data-i18n="aboutParagraph1">
+          Nama saya Moh Eka Prastiya. Saya adalah siswa SMK Krian 1 di kelas
+          XRPL 4 dengan nomor absen 10. Saya tinggal di Desa Becirongengor,
+          Wonoayu, dekat dengan teman sekelas saya, Irfan dan Riyan.
+        </p>
+
+        <p data-i18n="aboutParagraph2">
+          Saya ***** bermain voli. Sebelumnya saya bersekolah di SMPN 2
+          Wonoayu. Sekolah mengajarkan saya untuk mencoba hal baru,
+          bekerja sama dengan teman, dan terus berusaha.
+        </p>
+
+        <p data-i18n="aboutParagraph3">
+          Saya sedang belajar pengembangan perangkat lunak dan gim. Saya
+          ***** membuat situs web dan ingin meningkatkan kemampuan HTML,
+          CSS, dan JavaScript. Portofolio ini menjadi tempat saya berbagi
+          karya dan hal-hal yang saya pelajari.
+        </p>
+
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+
+            <div class="timeline-content">
+              <span class="timeline-year" data-i18n="eduNow">
+                Sekarang · SMK
+              </span>
+
+              <h4>SMK Krian 1 Sidoarjo</h4>
+
+              <p data-i18n="eduSmkDesc">
+                Kompetensi Keahlian Pengembangan Perangkat Lunak dan Gim
+                (PPLG) — Kelas XRPL 4.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+
+            <div class="timeline-content">
+              <span class="timeline-year" data-i18n="eduPrev">
+                Alumni · SMP
+              </span>
+
+              <h4>SMPN 2 Wonoayu</h4>
+
+              <p data-i18n="eduSmpDesc">
+                Menyelesaikan pendidikan menengah pertama serta aktif
+                dalam kegiatan olahraga voli dan kerja kelompok.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- KEAHLIAN BELAJAR -->
+    <section
+      class="skills-section section-wrap reveal"
+      id="keahlian"
+    >
+
+      <div class="projects-heading">
+
+        <div>
+          <p class="eyebrow" data-i18n="skillsEyebrow">
+            KEMAMPUAN BELAJAR
+          </p>
+
+          <h2>
+            <span data-i18n="skillsTitle">
+              Keahlian Belajar
+            </span>.
+          </h2>
+        </div>
+
+        <p>
+          <span data-i18n="skillsIntro">
+            Kemampuan yang membantu saya
+          </span>
+          <br>
+
+          <span data-i18n="skillsSubIntro">
+            memahami materi dengan lebih baik.
+          </span>
+        </p>
+
+      </div>
+
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+
+          <div class="skill-header">
+            <span data-i18n="skillUnderstand">Mudah Memahami Materi</span>
+            <strong>90%</strong>
+          </div>
+
+          <div class="progress-track">
+            <div
+              class="progress-fill"
+              style="width: 90%"
+            ></div>
+          </div>
+
+          <p>
+            <span data-i18n="skillUnderstandDesc">Mampu menangkap penjelasan dan memahami inti materi dengan cukup cepat.</span>
+          </p>
+
+        </div>
+
+
+        <div class="skill-card">
+
+          <div class="skill-header">
+            <span data-i18n="skillPractice">Belajar dengan Praktik</span>
+            <strong>88%</strong>
+          </div>
+
+          <div class="progress-track">
+            <div
+              class="progress-fill"
+              style="width: 88%"
+            ></div>
+          </div>
+
+          <p>
+            <span data-i18n="skillPracticeDesc">Lebih mudah memahami materi ketika langsung mencoba dan mempraktikkannya.</span>
+          </p>
+
+        </div>
+
+
+        <div class="skill-card">
+
+          <div class="skill-header">
+            <span data-i18n="skillLogic">Berpikir Logis</span>
+            <strong>85%</strong>
+          </div>
+
+          <div class="progress-track">
+            <div
+              class="progress-fill"
+              style="width: 85%"
+            ></div>
+          </div>
+
+          <p>
+            <span data-i18n="skillLogicDesc">Mampu memahami hubungan antarbagian dan mencari solusi secara bertahap.</span>
+          </p>
+
+        </div>
+
+
+        <div class="skill-card">
+
+          <div class="skill-header">
+            <span data-i18n="skillMemory">Mengingat Materi</span>
+            <strong>82%</strong>
+          </div>
+
+          <div class="progress-track">
+            <div
+              class="progress-fill"
+              style="width: 82%"
+            ></div>
+          </div>
+
+          <p>
+            <span data-i18n="skillMemoryDesc">Dapat mengingat materi yang sudah dipelajari terutama setelah melakukan latihan.</span>
+          </p>
+
+        </div>
+
+
+        <div class="skill-card">
+
+          <div class="skill-header">
+            <span data-i18n="skillFocus">Fokus Saat Belajar</span>
+            <strong>80%</strong>
+          </div>
+
+          <div class="progress-track">
+            <div
+              class="progress-fill"
+              style="width: 80%"
+            ></div>
+          </div>
+
+          <p>
+            <span data-i18n="skillFocusDesc">Berusaha menjaga fokus agar dapat memahami materi dengan lebih maksimal.</span>
+          </p>
+
+        </div>
+
+
+        <div class="skill-card">
+
+          <div class="skill-header">
+            <span data-i18n="skillDiscuss">Bertanya & Berdiskusi</span>
+            <strong>86%</strong>
+          </div>
+
+          <div class="progress-track">
+            <div
+              class="progress-fill"
+              style="width: 86%"
+            ></div>
+          </div>
+
+          <p>
+            <span data-i18n="skillDiscussDesc">Mau bertanya dan berdiskusi ketika ada materi yang belum dipahami.</span>
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PROYEK -->
+    <section
+      class="projects section-wrap reveal"
+      id="proyek"
+    >
+
+      <div class="projects-heading">
+
+        <div>
+          <p class="eyebrow" data-i18n="projectsEyebrow">
+            KARYA SAYA
+          </p>
+
+          <h2>
+            <span data-i18n="projectsTitle">
+              Proyek Pilihan
+            </span>.
+          </h2>
+        </div>
+
+        <div class="filter-bar">
+
+          <input
+            class="project-search"
+            id="project-search"
+            type="search"
+            placeholder="Cari proyek..."
+            aria-label="Cari proyek"
+            data-i18n-placeholder="projectSearchPlaceholder"
+            data-i18n-aria="projectSearchLabel"
+          >
+
+          <button
+            class="filter-btn is-active"
+            data-filter="all"
+            type="button"
+            data-i18n="filterAll"
+          >
+            Semua
+          </button>
+
+          <button
+            class="filter-btn"
+            data-filter="uiux"
+            type="button"
+          >
+            UI/UX
+          </button>
+
+          <button
+            class="filter-btn"
+            data-filter="web"
+            type="button"
+            data-i18n="filterWeb"
+          >
+            Desain Web
+          </button>
+
+        </div>
+
+      </div>
+
+
+      <div class="project-grid">
+
+        <article
+          class="project-card"
+          data-category="uiux"
+        >
+
+          <div class="project-art art-peach">
+            <span class="project-emoji">🪴</span>
+            <span class="art-label">GROW DAILY</span>
+          </div>
+
+          <div class="project-info">
+
+            <p class="project-category" data-i18n="projectCategoryGrowing">
+              UI/UX · APLIKASI
+            </p>
+
+            <h3 data-i18n="projectGrowingTitle">
+              Growing Space
+            </h3>
+
+            <p data-i18n="projectGrowingDesc">
+              Aplikasi sederhana untuk membangun kebiasaan baik dan memantau kemajuan harian.
+            </p>
+
+            <button
+              class="project-link"
+              type="button"
+              data-project="growing"
+            >
+              <span data-i18n="viewDetails">
+                Lihat detail
+              </span>
+              <span>↗</span>
+            </button>
+
+          </div>
+
+        </article>
+
+
+        <article
+          class="project-card"
+          data-category="web"
+        >
+
+          <div class="project-art art-lilac">
+            <span class="project-emoji">🎨</span>
+            <span class="art-label">KREASI LOKAL</span>
+          </div>
+
+          <div class="project-info">
+
+            <p class="project-category" data-i18n="projectCategoryGallery">
+              DESAIN WEB · HALAMAN UTAMA
+            </p>
+
+            <h3 data-i18n="projectGalleryTitle">
+              Creative Gallery
+            </h3>
+
+            <p data-i18n="projectGalleryDesc">
+              Ide halaman web untuk berbagi karya kreatif dari komunitas lokal.
+            </p>
+
+            <button
+              class="project-link"
+              type="button"
+              data-project="gallery"
+            >
+              <span data-i18n="viewDetails">
+                Lihat detail
+              </span>
+              <span>↗</span>
+            </button>
+
+          </div>
+
+        </article>
+
+
+        <article
+          class="project-card"
+          data-category="web"
+        >
+
+          <div class="project-art art-mint">
+            <span class="project-emoji">📚</span>
+            <span class="art-label">BACA SEBENTAR</span>
+          </div>
+
+          <div class="project-info">
+
+            <p class="project-category" data-i18n="projectCategoryReading">
+              WEB · RESPONSIF
+            </p>
+
+            <h3 data-i18n="projectReadingTitle">
+              Reading Break
+            </h3>
+
+            <p data-i18n="projectReadingDesc">
+              Situs buku dengan desain sederhana yang nyaman digunakan di berbagai perangkat.
+            </p>
+
+            <button
+              class="project-link"
+              type="button"
+              data-project="reading"
+            >
+              <span data-i18n="viewDetails">
+                Lihat detail
+              </span>
+              <span>↗</span>
+            </button>
+
+          </div>
+
+        </article>
+
+      </div>
+
+      <p class="project-empty" id="project-empty" role="status" aria-live="polite" hidden data-i18n="projectNoResults">
+        Tidak ada proyek yang cocok.
+      </p>
+
+    </section>
+
+
+    <!-- PRESTASI -->
+    <section
+      class="achievements section-wrap reveal"
+      id="prestasi"
+    >
+
+      <div class="projects-heading">
+
+        <div>
+          <p class="eyebrow" data-i18n="achievementsEyebrow">
+            PRESTASI SAYA
+          </p>
+
+          <h2>
+            <span data-i18n="achievementsTitle">Prestasi & Sertifikat</span>.
+          </h2>
+        </div>
+
+        <p>
+          <span data-i18n="achievementsIntro">Kumpulan pencapaian</span><br>
+          <span data-i18n="learningJourney">dalam perjalanan belajar saya.</span>
+        </p>
+
+      </div>
+
+
+      <div class="achievement-grid">
+
+        <div class="achievement-photo has-image">
+          <img
+            class="achievement-certificate"
+            src="https://cdn.phototourl.com/anon/2026-12-02-b873d1f6-9e87-4f0a-94ea-8acd0adaa84a.jpg"
+            alt="Sertifikat kursus Introduction to HTML dari SoloLearn"
+            data-i18n-alt="achievementCertificateAlt"
+          >
+        </div>
+
+        <div class="achievement-photo has-image">
+          <img
+            class="achievement-certificate achievement-photo-image"
+            src="https://cdn.phototourl.com/anon/2026-12-02-fc7d8cd5-0ad0-46dd-84f6-d102c5f41c34.jpg"
+            alt="Foto prestasi 02"
+            data-i18n-alt="achievementPhoto2"
+          >
+        </div>
+
+        <div class="achievement-photo has-image">
+          <img
+            class="achievement-certificate achievement-photo-image"
+            src="https://cdn.phototourl.com/anon/2026-12-02-cbf8c021-7178-437c-bd99-936b2110d190.jpg"
+            alt="Foto prestasi 03"
+            data-i18n-alt="achievementPhoto3"
+          >
+        </div>
+
+        <div class="achievement-photo has-image">
+          <img
+            class="achievement-certificate achievement-photo-image"
+            src="https://cdn.phototourl.com/anon/2026-12-02-806a5ce0-dce2-40a3-8228-e9cf255935d5.jpg"
+            alt="Foto prestasi 04"
+            data-i18n-alt="achievementPhoto4"
+          >
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- KONTAK -->
+    <section
+      class="contact section-wrap reveal"
+      id="kontak"
+    >
+
+      <div class="contact-content">
+
+        <p class="eyebrow" data-i18n="contactEyebrow">
+          PUNYA IDE?
+        </p>
+
+        <h2 data-i18n="contactTitle">
+          Mari berbincang.
+        </h2>
+
+        <p data-i18n="contactDescription">
+          Saya senang berbagi ide, belajar bersama, atau sekadar menyapa.
+        </p>
+
+        <div class="contact-meta">
+
+          <div class="meta-item">
+            <span>📍</span>
+            <span>
+              <span data-i18n="contactLocation">Desa Becirongengor, Wonoayu, Sidoarjo</span>
+            </span>
+          </div>
+
+          <div class="meta-item">
+            <span>✉️</span>
+            <span>
+              ekaprastya2021@gmail.com
+            </span>
+          </div>
+
+        </div>
+
+        <div class="contact-links">
+
+          <a
+            href="https://www.linkedin.com/in/prasss-ekaa-4108a0451/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+
+          <a
+            class="instagram-profile"
+            href="https://www.instagram.com/llleonardo_d_cprio/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka profil Instagram @llleonardo_d_cprio"
+            data-i18n-aria="instagramLabel"
+          >
+            <span class="instagram-icon" aria-hidden="true">◎</span>
+            <span class="instagram-copy">
+              <strong>Instagram</strong>
+              <small>@llleonardo_d_cprio</small>
+            </span>
+            <span class="instagram-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="mailto:ekaprastya2021@gmail.com">
+            Email
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <form
+        class="contact-form"
+        id="contact-form"
+      >
+
+        <div class="form-group">
+
+          <label for="sender-name" data-i18n="formNameLabel">
+            Nama Kamu
+          </label>
+
+          <input
+            type="text"
+            id="sender-name"
+            name="name"
+            placeholder="Masukkan nama..."
+            data-i18n-placeholder="formNamePlaceholder"
+            required
+          >
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label for="sender-message" data-i18n="formMsgLabel">
+            Pesan
+          </label>
+
+          <textarea
+            id="sender-message"
+            name="message"
+            rows="4"
+            placeholder="Tulis pesan..."
+            data-i18n-placeholder="formMsgPlaceholder"
+            required
+          ></textarea>
+
+        </div>
+
+
+        <button
+          type="submit"
+          class="button button-light form-submit"
+        >
+          <span data-i18n="sendEmail">
+            Kirim pesan
+          </span>
+          <span>↗</span>
+        </button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer section-wrap">
+
+    <p>
+      © <span id="current-year"></span>
+      Moh Eka Prastiya ·
+      <span data-i18n="footerNote">Terus belajar dan berkarya.</span>
+    </p>
+
+    <div class="social-links">
+
+      <a href="mailto:ekaprastya2021@gmail.com">
+        Email
+      </a>
+
+      <a
+        href="https://www.instagram.com/llleonardo_d_cprio/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Instagram
+      </a>
+
+    </div>
+
+  </footer>
+
+
+  <!-- MODAL -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    aria-hidden="true"
+  >
+
+    <div class="modal-card">
+
+      <button
+        type="button"
+        class="modal-close"
+        id="modal-close"
+      >
+        ✕
+      </button>
+
+      <div
+        class="modal-banner"
+        id="modal-banner"
+      >
+        <span
+          class="modal-emoji"
+          id="modal-emoji"
+        >
+          🪴
+        </span>
+      </div>
+
+      <div class="modal-body">
+
+        <p
+          class="project-category"
+          id="modal-category"
+        ></p>
+
+        <h3 id="modal-title"></h3>
+
+        <p id="modal-desc"></p>
+
+        <div
+          class="skill-list"
+          id="modal-tags"
+        ></div>
+
+        <div class="modal-actions">
+
+          <a
+            href="#kontak"
+            class="button button-primary"
+          >
+            <span data-i18n="discussProject">Diskusikan proyek ini</span> →
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <div
+    class="toast"
+    id="toast"
+  ></div>
+
+
+  <button
+    class="back-to-top"
+    id="back-to-top"
+    type="button"
+    aria-label="Kembali ke atas"
+  >
+    ↑
+  </button>
+
+</body>
+</html>
